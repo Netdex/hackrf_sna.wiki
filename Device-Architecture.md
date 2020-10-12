@@ -8,5 +8,7 @@ MVC model with selective mutual exclusion
 ## `ManualTuner(Device r1)`
 - 1 device, exclusive
 
-## `SwrAnalyzer(Transmitter t1, Receiver r1)`
-- 1 transmitter, 1 receiver, exclusive
+## `ScalarNetworkAnalyzer(Receiver r1, Transmitter t1?)`
+- 1 receiver, 1 transmitter (optional), exclusive
+- 2 port filter analysis w/ tracking generator or noise source
+- Multi-port antenna SWR/return loss analysis w/ RF bridge and tracking generator or noise source
